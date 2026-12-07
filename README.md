@@ -1,2 +1,5 @@
 # devops-course-2026
 DevOps course 2026
+
+## О проекте
+Учебный проект по DevOps. Вариант 1.
